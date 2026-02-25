@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NavBar</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .navbar{
+            display: flex;
+            color: aquamarine;
+            justify-content: space-between;
+            align-items: center;
+            background-color: aquamarine;
+            padding: 10px 20px;
+            position: fixed;
+            width: 100%;
+        }
+        .logo{
+            font-size: 30px;
+            color: rgb(45, 108, 163);
+            font-weight: 800;
+            padding: 10px;
+        }
+        .iconbar{
+            display: none;
+        }
+        .list{
+            display: flex;
+        }
+
+        .navbar li{
+            list-style: none;
+            margin-right: 20px;
+        }
+
+        .navbar li a{
+            text-decoration: none;
+            color: #000;
+            font-size: 20px;
+        }
+
+        @media(max-width: 768px){
+            .iconbar{
+                display: block;
+                color: #000;
+            }
+            .list{
+                display: none;
+                flex-direction: column;
+                background-color: antiquewhite;
+                 position: absolute;
+    top: 60px; 
+    right: 10px;
+    width: 0px;
+     
+
+            }
+            .list.active{
+                display: flex;
+            }
+            .list li{
+                align-items: center;
+            }
+           
+        }
+
+        .image{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: bisque;
+        }
+        .image img{
+            object-fit: contain;
+            height: auto;
+            width: 100%;
+        }
+
+        .btn{
+            padding: 10px 10px;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+          
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Pragati</div>
+        <div class="iconbar" onclick="toggleMenu()">=</div>
+        <ul class="list" id="lists">
+            <li><a href="./">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact">Contact</a></li>
+            <li><a href="./calculator.html">Calculator</a></li>
+        </ul>
+    </nav>
+
+    <div class="image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs2rBJ345s8hsxLenuyYi6w4Ds8uWRg9vVubwE43j51YaMJnWfVYy3hpk&s" alt="">
+    </div>
+    <div class="btn">
+        <button onclick="goToPage()">Next Page</button>
+    </div>
+    <script>
+        function toggleMenu(){
+            document.getElementById('lists').classList.toggle('active');
+        }
+
+        function goToPage(){
+            window.location.href ='about.html'
+        }
+    </script>
+</body>
+</html>

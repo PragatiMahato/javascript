@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+display: block;
+
+  justify-content: center;  /* horizontal */
+  align-items: center;      /* vertical */
+}
+   .container{
+    width: 100px;
+    height: 100px;
+    border: 2px solid brown;             
+    border-radius: 5%;
+    color: rgb(20, 48, 206);                         
+
+margin: 20px 20px 20px 20px;
+text-align: center;
+}
+.image{
+    /* border-radius: 50%; */
+    border: 5px;
+    height: 100%;
+    width: 100%;
+    object-fit: fill;
+}
+.img_container{
+    height: 500px;
+    width: 500px;
+    /* padding: 20px; */
+    border: 2px solid black;
+    /* margin: 40px; */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+table,tr,th{
+border: 4px solid red;
+border-collapse: collapse;
+}
+    </style>
+</head>
+<br>
+    <nav>
+        <a href="./home.html">Home</a>
+        <a href="./about.html">About</a>
+    </nav>
+    <div class="container">
+        <h4>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h4>
+    </div>
+    <i>This is Home Page</i>
+    <br>Lorem ipsum, dolor sit amet consectetur adipisicing elit. </br>Possimus alias ab itaque, sit impedit dolorum officia quis facilis amet</br> maiores ea inventore quod quibusdam nobis cum a fugiat, quasi magnam.</p>
+    <div class="img_container">
+        <img class="image" src="https://media.istockphoto.com/id/814423752/photo/eye-of-model-with-colorful-art-make-up-close-up.jpg?s=612x612&w=0&k=20&c=l15OdMWjgCKycMMShP8UK94ELVlEGvt7GmB_esHWPYE="/>
+
+    </div>
+    <small>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda perferendis veniam cupiditate at! Asperiores modi, sunt saepe, neque quae ipsa porro enim in, reiciendis non quod eum labore dicta laudantium.</small>
+
+    <button type="submit">Submit</button>
+  <del>  <mark>this is a book</mark></del>
+  <ul>home</ul>
+  <ul>about</ul>
+  <ul>contact</ul>
+  <ol>home</ol>
+  <ol>about</ol>
+  <ol>contact</ol>
+  <li>dd</li>
+  <li>jj</li>
+  <li>gjjhj</li>
+  <dl>
+
+    <dt>Cow</dt>
+    <dd>cow gives us milk</dd>
+    <dt>Sheep</dt>
+    <dd>Sheep gives us wool</dd>
+  </dl>
+
+  <table>
+    <tr>
+        <th>s.n</th>
+        <th>Animal</th>
+        <th>Produce</th>
+    </tr>
+    <tr>
+        <th>1</th>
+        <th>Cow</th>
+        <th>Milk</th>
+    </tr>
+  </table>
+  <a href="https://www.w3schools.com/html/html_links.asp">W3school</a>
+
+  <button onclick="alert('hello')">Disable</button>
+  <form action="/">
+    <input type="text" name="fname">
+    <label for="gender">Gender</label>
+    <select name="gender" id="gen">
+        <option value="male">male</option>
+        <option value="female">female</option>
+    </select>
+  <button type="reset">reset</button>
+  </form>
+
+  <input type="number" id="num1" placeholder="enter a number">
+  <input type="number" id="num2" placeholder="enter a number">
+  <button onclick="calculate()">Result</button>
+  <h1 id="result"></h1>
+  <footer>
+    <h1>Footer</h1>
+  </footer>
+ 
+
+<script>
+function calculate(){
+  let a = Number(document.getElementById('num1').value);
+let b = Number(document.getElementById('num2').value);
+
+let sum = a + b;
+
+document.getElementById("result").innerHTML = "Sum:" + sum;
+}
+</script>
+    </body>
+</html>

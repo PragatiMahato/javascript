@@ -1,0 +1,53 @@
+nav {
+  background-color: blue;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  position: sticky;
+  top: 0;
+}
+nav a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 20px;
+  color: white;
+}
+
+body {
+  margin: 0;
+}
+
+.center-img {
+  position: relative; /* Important for form overlay */
+  width: 100%;
+}
+
+.center-img img {
+  width: 100%;
+  height: auto;
+}
+
+form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input,
+button {
+  display: block;
+  width: 200px;
+  margin: 10px auto;
+  padding: 10px;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=style.css.map */

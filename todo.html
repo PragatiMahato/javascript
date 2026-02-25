@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDO List</title>
+</head>
+<body>
+    <div class="container">
+        <input type="text" placeholder="name" required id="value">
+        <button type="button" onclick="getinp()">Add</button>
+        <h1 id="list"></h1>
+        <button id="dlt" onclick="handleReverse()">Delete</button>
+
+        <h1 id="heading"> Hello </h1>
+        <h1 id="hed"></h1>
+    </div>
+
+    <script>
+        // function addList(value){
+        //   const item =  document.getElementById('value').value;
+        //   document.getElementById('list').innerHTML = item;
+        // }
+
+        // function deleteItem(buton){
+        //     button.innerHTML.deleteItem();
+        // }
+
+    //     function secRev(str){
+    //         return str.split('').reverse().join('');
+    //     }
+
+    //  console.log(secRev("hello")); 
+    //    function reverseStr(str){
+    //     return str.split('').reverse().join('');
+    //    }
+       function palindrome(str){
+        let pal = str.split('').reverse().join('');
+        return str == pal;
+       }
+    console.log(palindrome("madam"));
+
+
+    function larg(arr){
+        return Math.max(...arr);
+    }
+    console.log(larg([1,2,3,4,5,6]));
+
+
+    function duplicate(arr){
+        return [...new Set(arr)];
+    
+    }
+
+    function countVowel(str){
+        let count = 0;
+        let vowels = "aeiouAEIOU"
+
+        for (let char of str){
+            if(vowels.includes(char)){
+                 count++;
+            }
+        }
+        return count;
+    }
+
+function getinp(){
+    let text = document.getElementById("value").value;   
+document.getElementById("list").innerHTML = text; 
+}
+    console.log(countVowel("pragati"));
+
+    console.log(duplicate([1,2,3,2,1,4,5,4,6,5,7,8]));
+
+       function handleReverse(){
+        var text = document.getElementById('value').value;
+        var rev = reverseStr(text);
+        document.getElementById('list').innerHTML = rev;
+
+       }
+    </script>
+</body>
+</html>
